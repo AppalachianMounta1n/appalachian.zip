@@ -12,6 +12,3 @@ System administration, Linux, malware analysis, the Rust programming language, a
 ## Current focus
 
 Rust development, Minecraft modding, and wireless network security.
-
-> Paste any extra text from your old `about.html` here.
-{: .prompt-tip }
