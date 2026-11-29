@@ -9,7 +9,3 @@
 - type: linkedin
   icon: "fab fa-linkedin"
   url: "https://www.linkedin.com/in/lily-gross-lbg/"
-  
-- type: rss
-  icon: "fas fa-rss"
-  noblank: true
