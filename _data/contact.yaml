@@ -1,6 +1,5 @@
 - type: github
   icon: "fab fa-github"
-  url: "https://github.com/AppalachianMounta1n"
 
 - type: codeberg
   icon: "fa-brands fa-codeberg"
