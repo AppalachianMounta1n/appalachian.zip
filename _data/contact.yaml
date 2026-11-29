@@ -8,3 +8,11 @@
 - type: linkedin
   icon: "fab fa-linkedin"
   url: "https://www.linkedin.com/in/lily-gross-lbg/"
+
+- type: docker
+  icon: "fa-brands fa-docker"
+  url: "https://hub.docker.com/u/appalachianmounta1n"
+
+- type: mastodon
+  icon: "fa-brands fa-mastodon"
+  url: "https://tech.lgbt/@appalachian"
