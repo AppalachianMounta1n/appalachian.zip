@@ -16,7 +16,7 @@ timezone:
 
 title: Appalachian # the main title
 
-tagline: Computer Scientist · Cybersecurity · Rust # it will display as the subtitle
+tagline: Computer Scientist | Cybersecurity | Operational Technology | Operating System Development # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Personal site of Appalachian, a computer scientist focused on Rust development,
@@ -37,12 +37,11 @@ social:
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: Appalachian
   email: # change to your email address
-  fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
+  fediverse_handle: "@appalachian@tech.lgbt" # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
     - https://appalachian.zip
     # Uncomment below to add more social links
-    # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
 
 # Site Verification Settings
@@ -89,7 +88,7 @@ pageviews:
 #     light — Use the light color scheme
 #     dark — Use the dark color scheme
 #
-theme_mode: # [light | dark]
+theme_mode: dark # [light | dark]
 
 # The CDN endpoint for media resources.
 # Notice that once it is assigned, the CDN url

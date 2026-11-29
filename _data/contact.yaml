@@ -1,0 +1,15 @@
+- type: github
+  icon: "fab fa-github"
+  url: "https://github.com/AppalachianMounta1n"
+
+- type: codeberg
+  icon: "fa-brands fa-codeberg"
+  url: "https://codeberg.org/Appalachian"
+
+- type: linkedin
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/lily-gross-lbg/"
+  
+- type: rss
+  icon: "fas fa-rss"
+  noblank: true
